@@ -1,0 +1,27 @@
+graph TD
+    subgraph 2-Acre Plot (Approx. 293' x 293')
+        A[Pits & Entrance]
+        B(Start Straight - 50ft)
+        C((Turn 1: Tall Berm R))
+        D(Section 2: 25ft Tabletop)
+        E((Turn 2: Flat Corner L))
+        F(Section 3: 4 Rollers Rhythm)
+        G((Turn 3: Off-Camber R))
+        H(Section 4: 40ft Step-Up/Tabletop)
+        I((Turn 4: Sweeping Berm L))
+        J[Crossover/Finish Line]
+
+        A -- Access --> B
+        B --> C
+        C --> D
+        D --> E
+        E --> F
+        F --> G
+        G --> H
+        H --> I
+        I -- Over/Under --> J
+        J -- Short Connection --> A
+    end
+
+    style A fill:#DDAA88,stroke:#333
+    style J fill:#CCEEFF,stroke:#333
